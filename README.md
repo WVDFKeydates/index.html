@@ -1,2 +1,2 @@
 # index.html
-period 8
+period 7
